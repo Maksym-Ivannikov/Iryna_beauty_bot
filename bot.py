@@ -192,9 +192,9 @@ async def contacts_cmd(m: types.Message, state: FSMContext = None):
         await state.finish()
     await m.answer(
         """Адреса:
-Strada Ion Bogdan 18
-Верхній домофон 6
-https://maps.app.goo.gl/7AJXbvq1o9aeDUHR7?g_st=ipc
+Strada Răspântiilor 17
+Домофон Etaj 2, AP 2
+https://maps.app.goo.gl/ediJ4GpmaPxjY8DW6?g_st=ic
 Instagram: https://www.instagram.com/bryzhyk.brows.bucharest?igsh=MXVxbTd0NDV5bTFscQ=="""
     )
 
